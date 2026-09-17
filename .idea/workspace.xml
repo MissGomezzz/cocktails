@@ -4,44 +4,14 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="457d90bc-8dd6-477d-bdaf-7ea3fa20e6c4" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/barmate.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/jarRepositories.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/markdown.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/barmate/src/main/java/com/angelagomez/barmate/model/Cocktail.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/barmate/src/main/java/com/angelagomez/barmate/model/CocktailIngredient.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/barmate/src/main/java/com/angelagomez/barmate/model/Ingredient.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/barmate/src/main/java/com/angelagomez/barmate/model/IngredientType.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/barmate/src/main/java/com/angelagomez/barmate/model/Unit.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/barmate/src/main/java/com/angelagomez/barmate/repository/CocktailIngredientRepository.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/barmate/src/main/java/com/angelagomez/barmate/repository/CocktailRepository.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/barmate/src/main/java/com/angelagomez/barmate/repository/IngredientRepository.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/barmate/src/main/java/com/angelagomez/barmate/service/CocktailService.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/barmate/src/main/java/com/angelagomez/barmate/service/IngredientService.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/barmate/src/main/resources/images/barmate_er_diagram.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-    </list>
+    <list default="true" id="51a38974-0ca8-488b-9f00-277b24f33ad2" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
-  <component name="FileTemplateManagerImpl">
-    <option name="RECENT_TEMPLATES">
-      <list>
-        <option value="Enum" />
-        <option value="Interface" />
-        <option value="Class" />
-      </list>
-    </option>
-  </component>
   <component name="Git.Settings">
-    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
   </component>
   <component name="MavenImportPreferences">
     <option name="generalSettings">
@@ -51,12 +21,10 @@
     </option>
   </component>
   <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 6
+  "customColor": "",
+  "associatedIndex": 5
 }]]></component>
-  <component name="ProjectId" id="3G1U9HwKtI31bBFu4P3U7rlwfnW" />
-  <component name="ProjectLevelVcsManager">
-    <ConfirmationsSetting value="2" id="Add" />
-  </component>
+  <component name="ProjectId" id="3G1U5sQrj8bNeA80gOmXYYev7BS" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
@@ -64,21 +32,9 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "Spring Boot.BarmateApplication.executor": "Run",
-    "git-widget-placeholder": "main",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/Users/sofia/barmate/barmate/src/main/resources/images",
-    "settings.editor.selected.configurable": "reference.projectsettings.compiler.annotationProcessors"
+    "RunOnceActivity.ShowReadmeOnStart": "true"
   }
 }]]></component>
-  <component name="RecentsManager">
-    <key name="CopyFile.RECENT_KEYS">
-      <recent name="C:\Users\sofia\barmate\barmate\src\main\resources\images" />
-    </key>
-  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -88,11 +44,11 @@
   </component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
-      <changelist id="457d90bc-8dd6-477d-bdaf-7ea3fa20e6c4" name="Changes" comment="" />
-      <created>1783138418018</created>
+      <changelist id="51a38974-0ca8-488b-9f00-277b24f33ad2" name="Changes" comment="" />
+      <created>1783138389851</created>
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
-      <updated>1783138418018</updated>
+      <updated>1783138389851</updated>
     </task>
     <servers />
   </component>
